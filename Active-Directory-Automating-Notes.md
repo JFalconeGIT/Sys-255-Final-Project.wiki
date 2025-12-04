@@ -61,4 +61,3 @@ New-ADUser -Name $_.Name -GivenName $_.FirstName -Surname $_.LastName -SamAccoun
 }
 
 Automating Active Directory management with PowerShell significantly enhances efficiency for system administrators and IT professionals. By mastering the basics of user, group, and computer management, as well as leveraging scripts for automation, you can streamline repetitive tasks and ensure consistency across your AD environment.
-

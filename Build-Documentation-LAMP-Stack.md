@@ -1,10 +1,5 @@
 # Build Documentation - SYS-255 Final Project
 
-**Authors:** Jayden Falcone & Logan Savage  
-**Project:** Automated LAMP Stack Deployment
-
----
-
 ## What This Project Does
 
 This project automatically sets up a complete web server with:

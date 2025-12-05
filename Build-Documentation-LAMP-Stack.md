@@ -2,7 +2,7 @@
 
 ## What This Project Does
 
-This project automatically sets up a complete web server with:
+This portion of the project automatically sets up a complete web server with:
 - Apache web server
 - MySQL database
 - PHP programming language
@@ -11,8 +11,6 @@ This project automatically sets up a complete web server with:
 Everything is automated using Ansible - just run one command and it sets up everything.
 
 ---
-
-## What You Need
 
 ### Before You Start
 
@@ -44,7 +42,7 @@ cd Sys-255-Final-Project/sysfinal
 ansible-playbook ansible1.yml
 ```
 
-That's it! Wait 5-10 minutes for everything to install.
+That's it, now wait 5-10 minutes for everything to install.
 
 ---
 

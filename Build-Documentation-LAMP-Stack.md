@@ -299,5 +299,3 @@ http://[your-ip-address]
 **⚠️ Change passwords for production use!**
 
 ---
-
-*This project automates the complete setup of a LAMP stack web server for SYS-255 coursework.*

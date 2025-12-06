@@ -42,22 +42,16 @@ Before executing anything in powershell, there's a few variables that should be 
 
 ***
 
-# [Example of Setup](https://dev.to/ekurtovic/automating-active-directory-deployment-on-windows-server-2022-using-powershell-script-3b2p)
+Automating Active Directory management with PowerShell significantly enhances efficiency for system administrators and IT professionals. By mastering the basics of user, group, and computer management, as well as leveraging scripts for automation, you can streamline repetitive tasks and ensure consistency across your AD environment.
 
 ***
 
-# Automating Creation of on-prem AD groups using Powershell
+# Step by Step of AD Setup and Deployment 
+##Prereqs: 
 
-You can automate the creation of groups in AD by using Powershell as well. In the screenshot below the script shows to create a group all you need to specify is the group name, organizational unit, description, and filters that go along with it. 
+Active Directory and Active Directory Domain Services is installed and configured. 
 
-<img width="671" height="843" alt="Screenshot 2025-11-17 at 11 35 09 PM" src="https://github.com/user-attachments/assets/e4a7e522-2cd6-42f6-9e58-0d40731aff27" />
+> Configured meaning is part of a domain and is the domain controller. 
 
-You can create scripts to automate common tasks. Here’s an example script that creates multiple users from a CSV file:
+Install DHCP and DNS server roles but do not configure until automation. 
 
-Import-Csv “C:\path\to\users.csv” | ForEach-Object {
-
-New-ADUser -Name $_.Name -GivenName $_.FirstName -Surname $_.LastName -SamAccountName $_.SamAccountName -UserPrincipalName $_.UserPrincipalName -AccountPassword (ConvertTo-SecureString $_.Password -AsPlainText -Force) -Enabled $true
-
-}
-
-Automating Active Directory management with PowerShell significantly enhances efficiency for system administrators and IT professionals. By mastering the basics of user, group, and computer management, as well as leveraging scripts for automation, you can streamline repetitive tasks and ensure consistency across your AD environment.
